@@ -1,0 +1,25 @@
+name: TempleVIP
+version: ${version}
+main: br.templevip.TempleVIP
+api-version: '26.3'
+description: VIP e Rank com celebracao, comandos /vip e /rank e tags quadradas acima da cabeca.
+author: InversoBruh
+depend: [LuckPerms]
+softdepend: [PlaceholderAPI, Essentials, LuckTAB, floodgate, Geyser-Spigot]
+commands:
+  vip:
+    description: Da, remove ou lista VIPs (apenas OP).
+    usage: /vip <jogador> <vip> <temp|perm> [tempo]
+    permission: templevip.admin
+  rank:
+    description: Da, remove ou lista Ranks (apenas OP).
+    usage: /rank <jogador> <rank> <temp|perm> [tempo]
+    permission: templevip.admin
+  templevip:
+    description: Recarrega o TempleVIP.
+    usage: /templevip reload
+    permission: templevip.admin
+permissions:
+  templevip.admin:
+    description: Usar os comandos do TempleVIP.
+    default: op
